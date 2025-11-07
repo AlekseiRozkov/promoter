@@ -1,0 +1,87 @@
+/* HIGHLIGHT*/
+.highlight {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	max-width: 100%;
+	background-color: $primary-color;
+	padding-bottom: 80px;
+}
+
+.highlight.white {
+	background-color: $white-color;
+}
+
+.highlight-container {
+	padding: 0 20px;
+	z-index: 1;
+}
+
+.highlight-text {
+	max-width: 1024px;
+	padding: 80px 128px;
+	//margin-top: -170px;
+	margin-top: -15%;
+	background-color: $secondary-color;
+	color: $white-color;
+	text-align: center;
+}
+
+
+.highlight-team {
+	background-color: transparent;
+	padding-bottom: 0px;
+}
+
+.highlight-team .highlight-text {
+	margin-top: 0;
+}
+
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1280px) {
+  .news__articles {
+    grid-template-columns: 1fr; 
+    gap: 64px;
+  }
+
+  .news__article-title {
+    height: auto;
+  }
+
+  .news__article-link-img {
+    width: 130px;
+    height: 90px;
+  }
+   
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) { 
+	.about-hero__title {
+		padding-top: 40px;
+	}
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) { 
+	.highlight {
+		padding-bottom: 40px;
+	}
+	.highlight-text {
+		padding: 30px;
+	}
+
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+	.highlight-text {
+		padding: 20px;
+	}
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

@@ -1,0 +1,112 @@
+.button {
+    position: relative;
+    display: inline-flex;
+    user-select: none;
+    touch-action: manipulation;
+    vertical-align: middle;
+    text-align: center;
+    white-space: normal;
+    word-wrap: normal;
+    cursor: pointer;
+}
+
+.link-button {
+    position: relative;
+    display: inline-flex;
+    cursor: pointer;
+    background-color: transparent;
+    text-align: center;
+    color: $third-color;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 12px;
+
+    width: auto;
+    max-width: none;
+    align-self: flex-start; 
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    line-height: 150%;
+    font-weight: 400;
+    transition: color 0.3s ease, background-color 0.3s ease;  
+}
+
+.link-button-right::after {
+    content: '';
+    display: inline-flex;
+    margin-left: 8px;
+    width: 9px;
+    height: 15px;
+    mask-image: url('../../img/iconsbig/arrow-right.svg'); 
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    background-color: currentColor;
+
+    align-self: center;
+}
+
+
+.link-button-left::before {
+    content: '';
+    display: inline-flex;
+    margin-right: 8px;
+    width: 9px;
+    height: 15px;
+    mask-image: url('../../img/iconsbig/arrow-left.svg'); 
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    background-color: currentColor;
+
+    align-self: center;
+}
+
+
+.link-button:hover {
+    background-color: $secondary-color;
+    color: $white-color;
+}
+
+.link-button-icon {
+    color: $white-color;
+}
+
+
+.primary-button {
+	position: relative;
+	display: inline-flex;
+	cursor: pointer;
+	background-color: transparent;
+	text-align: center;
+	color: $white-color;
+	background-color: $secondary-color;
+	border: none;
+	border-radius: 50px;
+	padding: 10px 30px;
+
+	width: auto;
+	max-width: none;
+	align-self: flex-start; 
+
+	font-family: 'Roboto', sans-serif;
+	font-size: 18px;
+	line-height: 150%;
+	font-weight: 400;
+	transition: color 0.3s ease, background-color 0.3s ease;  
+}
+
+.primary-button:hover {
+	background-color: $primary-color;
+	color: $white-color;
+}
+
+.primary-button.center {
+	align-self: center;
+}
+
+@media (max-width: 992px){
+    .link-button {
+        font-size: 16px;
+        line-height: 140%;   
+    }
+}

@@ -1,0 +1,61 @@
+.values-main {
+	flex-direction: column;
+}
+.values-hero {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+}
+
+.values-hero__title {
+	margin: 170px 0 40px;
+}
+
+.values-hero-wrapper {
+	max-width: 60%;
+}
+
+.principles {
+	background: $primary-color;
+	color: $white-color;
+	padding: 90px 0 190px;
+}
+
+.principles-content {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+
+.principle-title {
+	margin-bottom: 24px;
+}
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1280px) {  
+	
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+	.values-hero__title {
+		margin: 40px 0 40px;
+	}
+	.values-hero-wrapper {
+		max-width: 100%;
+	}
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) { 
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+	.principles {
+		padding: 40px 0 150px;
+	}
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

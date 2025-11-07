@@ -1,0 +1,33 @@
+/* ==========================================================================
+   SPECIFICATION
+   ========================================================================== */
+@import "spec/fonts";
+@import "spec/var";
+@import "spec/global";
+@import "spec/visually-hidden";
+@import "spec/button";
+@import "spec/animation";
+
+
+
+/* ==========================================================================
+   MODULES
+   ========================================================================== */
+@import "modules/header"; 
+@import "modules/footer"; 
+@import "modules/higlight"; 
+
+
+
+   
+/* ==========================================================================
+   HOME PAGE
+   ========================================================================== */
+@import "page/index";
+@import "page/about";
+@import "page/article";
+@import "page/news";
+@import "page/esg";
+@import "page/our-team";
+@import "page/our-values";
+@import "page/career";

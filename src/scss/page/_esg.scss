@@ -1,0 +1,93 @@
+.esg-main {
+	flex-direction: column;
+}
+.esg-hero {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+}
+
+.esg-hero__title {
+	margin: 115px 0 40px;
+	color: $primary-color;
+}
+
+.esg-hero-wrapper {
+	max-width: 60%;
+}
+
+
+.commitments {
+	margin-top: -80px;
+
+}
+
+.commitments-wrapper {
+
+}
+
+
+.commitment-item.light-blue {
+	background-color: $light-blue-color;
+}
+
+.commitment-item.blue {
+	background-color: $primary-color;
+	color: $white-color;
+	padding-bottom: 140px;
+}
+
+.commitment-item-wrapper {
+	padding-top: 80px;
+	padding-bottom: 80px;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+
+.commitment-list {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	list-style-type: none; 
+  	padding-left: 0;
+}
+
+.commitment-list-item {
+	position: relative; 
+	padding-left: 30px; 
+	background-image: url('../../img/pattern/pattern_li.svg'); 
+	background-repeat: no-repeat;
+	background-position: 0 5px; 
+	background-size: 20px 20px
+ }
+
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1280px) {  
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+	.esg-hero__title {
+		margin: 40px 0 40px;
+	}
+	.esg-hero-wrapper {
+		max-width: 100%;
+	}
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) { 
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+	.commitment-item.blue {
+		padding-bottom: 80px;
+	}
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

@@ -1,0 +1,282 @@
+.main {
+  margin: 0;
+  padding: 120px 0 210px;
+}
+
+.firstpage {
+  background-color: $primary-color;
+  color: $white-color;
+}
+
+.pattern {
+  position: absolute;
+  right: 0;
+  top: 0;
+  max-width: 713px;
+  width: 40%;
+  height: auto;
+  z-index: 2;
+}
+
+.pattern__img {
+  width: 100%;
+  height: auto;
+}
+
+/* HERO */
+
+.hero-content {
+  margin-bottom: 80px;
+}
+
+.hero-content__title {
+  max-width: 600px;
+  margin-bottom: 40px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.hero-content__text {
+  max-width: 624px;
+  
+  &:not(:last-child) {
+    margin-bottom: 16px;
+  }
+}
+
+
+/* Piletilevi group logos */
+
+.pg-logos {
+	gap: 40px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16%, 5fr));
+	max-width: 800px;
+	gap: 40px;
+	margin-bottom: 120px;
+ }
+
+.pg-logos_link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: $white-color;
+  width: auto;
+  transition: background-color 0.3s ease;
+}
+
+.pg-logos_link:hover {
+  background-color: rgba(255, 255, 255, 0.30);
+  border-radius: 8px;
+}
+
+.pg-logos_text {
+  margin: 0 0 10px 0;
+}
+
+.pg-logos_img {
+  max-width: 140px;
+}
+
+
+/* NEWS */
+.news {
+  display: flex;
+  flex-direction: column;
+}
+
+.news__header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.news__articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 60px; 
+}
+
+.news__article {
+  display: flex;
+  flex-direction: column;
+  min-width: 170px; 
+  box-sizing: border-box; 
+}
+
+.news__article-pattern {
+  position: relative;
+  height: 110px;
+}
+
+.news-pattern-v1 {
+  position: absolute;
+  bottom: -50px;
+  left: -50px;
+}
+
+.news-pattern-v2 {
+  position: absolute;
+  top: -50px;
+  left: 160px;
+}
+
+.news-pattern-v3 {
+  position: absolute;
+  bottom: -50px;
+  left: 110px;
+}
+
+
+.news__article-link {
+  display: flex;
+  gap: 20px;
+}
+
+.news__article-link-img {
+  width: 160px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.news__article-content {
+  flex-grow: 1; 
+  min-width: 170px;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.news__article-meta {
+  display: flex;
+  gap: 15px;
+}
+
+.meta-flag {
+  width: 20px;
+  height: 20px;
+}
+
+.meta-logo {
+  max-height: 20px;
+  max-width: 100%;
+}
+
+.news__article-title {
+  height: 54px;
+  color: $white-color;
+  overflow: hidden; 
+  text-overflow: ellipsis; 
+}
+
+.news__article-date {
+  color: $medium-gray-color;
+}
+
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1280px) {
+  .news__articles {
+    grid-template-columns: 1fr; 
+    gap: 64px;
+  }
+
+  .news__article-title {
+    height: auto;
+  }
+
+  .news__article-link-img {
+    width: 130px;
+    height: 90px;
+  }
+   
+  .news-pattern-v1 {
+	bottom: -30px;
+	left: -50px;
+ }
+ 
+ .news-pattern-v2 {
+	top: -50px;
+	left: 130px;
+ }
+ 
+ .news-pattern-v3 {
+	bottom: -30px;
+	left: 80px;
+ }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+  .pattern {
+    position: relative; 
+    margin-left: auto;
+    width: 80%;
+  }
+
+  .hero {
+    padding: 40px 0px 180px;
+    position: relative;
+    }
+
+    .news__article-link-img {
+      width: 120px;
+      height: 82.5px;
+    }
+
+    .news-pattern-v1 {
+      bottom: -22px;
+      left: -50px;
+    }
+    
+    .news-pattern-v2 {
+      top: -50px;
+      left: 120px;
+    }
+    
+    .news-pattern-v3 {
+      bottom: -22px;
+      left: 70px;
+    }
+
+	 .pattern {
+		order: -1;
+	}
+  }
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) {
+  
+	.pg-logos {
+		grid-template-columns: repeat(auto-fill, minmax(25%, 3fr));
+	 }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+  .pattern {
+    max-width: 354px;
+    width: 100%;
+    padding-left: 20px;
+  }
+
+  .hero-content {
+    margin-bottom: 40px;
+  }
+
+  .hero-content__text:not(:last-child) {
+    margin-bottom: 10px;
+  }
+
+
+  .pg-logos {
+    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(25%, 2fr));
+  }
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

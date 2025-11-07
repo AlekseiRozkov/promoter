@@ -1,0 +1,133 @@
+.career-main {
+	flex-direction: column;
+}
+.career-hero {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+}
+
+.career-hero__title {
+	margin: 115px 0 40px;
+	color: $primary-color;
+}
+
+.career-hero-wrapper {
+	max-width: 60%;
+}
+
+
+.vacancy {
+	padding-bottom: 80px;
+}
+
+.vacancy-overview-title {
+	text-align: center;
+}
+
+
+
+.vacancy-title {
+
+}
+.vacancy-item {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	padding-top: 80px;
+	padding-bottom: 80px;
+}
+
+.vacancy-item:not(:last-child) {
+	border-bottom:1px solid $medium-gray-color ;
+}
+
+
+.vacancy-detail-item {
+	
+}
+.vacancy-label {
+	color: $medium-gray-color;
+	margin-bottom: 10px;
+}
+
+.vacancy-details {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	justify-content: space-between;
+	gap: 40px;
+	list-style-type: none; 
+  	padding-left: 0;
+}
+
+
+.join-us {
+	background-color: $primary-color;
+	padding-top: 80px;
+	padding-bottom: 170px;
+}
+
+.join-us-wrapper {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+
+
+.join-us-title {
+	color: $white-color;
+ }
+
+.join-us-text {
+	color: $white-color;
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1280px) {  
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+	.career-hero__title {
+		margin: 40px 0 40px;
+	}
+	.career-hero-wrapper {
+		max-width: 100%;
+	}
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) { 
+	.vacancy-details {
+		display: grid;
+		grid-template-columns: 1fr 1fr; // Задаем две колонки с равной шириной
+		gap: 40px;
+		list-style-type: none; 
+		padding-left: 0;
+	}
+	
+	.vacancy-details > li:first-child {
+		grid-column: 1 / -1; 
+	}
+
+	.vacancy-item {
+		padding: 40px;
+		margin-left: -40px;
+		margin-right: -40px;
+  }
+	
+	
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

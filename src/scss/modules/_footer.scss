@@ -1,0 +1,132 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: $light-gray-color;
+}
+
+.footer__container {
+  position: relative;
+  width: 100%;
+  max-width: 1392px;
+}
+
+.footer__content {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 80px;
+}
+
+.footer__contact {
+  padding: 80px 40px 115px;
+}
+
+.footer__title {
+  color: $black-color;
+  margin-bottom: 10px;
+}
+
+.footer__item {
+  display: flex;
+  flex-direction: row;
+}
+
+.footer__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__pattern-img-1 {
+  position: absolute;
+  left: 0;
+  top: -100px;
+  width: 355px;
+  height: auto;
+
+  z-index: 3;
+}
+
+.footer__pattern-img-2 {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 355px;
+  height: auto;
+}
+
+
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1200px) {
+  /**/
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+  .footer__content {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+  }
+  .footer__pattern-img-1 {
+    position: relative;
+  }
+
+  .footer__pattern-img-1 {
+    max-width: 273px;
+  }
+  .footer__contact {
+    padding: 30px 0 92px;
+    margin-top: -100px;
+  }
+
+  .footer__pattern-img-2 {
+    max-width: 174px;
+  }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) {
+  
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+
+  .footer__pattern-img-1 {
+    max-width: 220px;
+    left: 20px;
+    top: -132px;
+  }
+
+  .footer__pattern-img-2 {
+    max-width: 176px;
+  }
+
+  .footer__content {
+    padding: 20px;
+    justify-content: start;
+  }
+
+  .footer__contact {
+    padding: 30px 0px 164px;
+  }
+
+  .footer {
+    position: relative;
+    z-index: 1;
+  }
+
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

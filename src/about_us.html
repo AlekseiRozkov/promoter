@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Make your event visible</title>
+
+    <!-- Icon for webpage -->
+    <link rel="shortcut icon" href="img/favicon/favicon.ico" type="image/x-icon" />
+
+    <!-- Apple Touch Icons  -->
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="img/favicon/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="img/favicon/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="img/favicon/apple-touch-icon-144x144.png" />
+
+    <!-- For Android -->
+    <link rel="icon" sizes="192x192" href="img/favicon/android-chrome-192x192.png" />
+    <link rel="icon" sizes="512x512" href="img/favicon/android-chrome-512x512.png" />
+
+    <!--  For Windows -->
+    <meta name="msapplication-TileImage" content="img/favicon/mstile-144x144.png" />
+    <meta name="msapplication-TileColor" content="#19005F" />
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body class="about">
+    <div class="wrapper">
+      <!-- Header -->
+      <include src="./src/modules/header_v2.html"></include>
+      <div class="pattern">
+        <img class="pattern__img" src="./img/pattern/pattern_about.svg" alt="Pattern Image">
+      </div>   
+      <!-- Main page -->
+      <main class="about-main">
+        <section class="about-hero">
+          <div class="container">
+            <h1 class="about-hero__title heading-xl">Your experienced ticketing partner in 7 countries</h1>
+    
+            <div class="about-stats">
+                <div class="about-stat">
+                    <div class="about-stat__number heading-l">
+							
+							<span class="data">320</span>
+							<span>M€</span>
+					</div>
+                    <div class="about-stat__text body-m">total annual ticket sales revenue</div>
+                </div>
+    
+                <div class="about-stat">
+                    <div class="about-stat__number heading-l " style="display: flex;">
+							<span class="data" style="flex-basis: 50%; text-align: right;">
+								17
+							</span>
+						<span style="flex-basis: 50%; text-align: left;">M</span></div>
+                    <div class="about-stat__text body-m">tickets issued annually</div>
+                </div>
+    
+                <div class="about-stat">
+                    <div class="about-stat__number heading-l data">116 M</div>
+                    <div class="about-stat__text body-m">website visits annually</div>
+                </div>
+    
+                <div class="about-stat">
+                    <div class="about-stat__number heading-l data">250+</div>
+                    <div class="about-stat__text body-m">employees</div>
+                </div>
+            </div>
+    
+            <div class="about-description body-m">
+              <p>
+                Piletilevi Group is owned by entrepreneur <span><b>Sven Nuutmann's</b></span> investment company <b>Angel Rose Capital</b> and the private equity investment firm <b>BaltCap.</b> 
+              </p>
+                
+              <p>
+                Piletilevi is an international ticket sales company which operates in <b>Estonia, Latvia, Lithuania, Romania, Czech Republic, Slovakia, and Poland</b>, 
+                and has marked a significant milestone this year, celebrating 27 years of successful operations.
+              </p>
+
+              <p>
+                The Piletilevi Group is the leading ticket sales platform in the Baltic States and is the largest ticket sales operator in Central Europe.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="about-img">
+          <img src="./img/about/about-img.png" alt="">
+        </section>
+        <include src="./src/modules/higlight-about.html"></include>
+        <section class="about-projection  ">
+          <p class="container-2 about-projection-text body-m ">Looking ahead, Piletilevi Group's forecasts for 2024 paint a picture of growth and expanded reach. With a targeted population coverage of 79 million people, the group expects to generate a total annual ticket sales revenue of 320 million euros, stemming from the impressive number of 17 million tickets issued. The projected 116 million website visits are a testament to the company's online platform's popularity and user-friendliness. A strong workforce of 250 employees stands behind these anticipated achievements, showcasing Piletilevi Group's commitment to excellence and customer satisfaction.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <include src="./src/modules/footer.html"></include>
+  </body>
+  <script src="js/main.js"></script>
+
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.2/gsap.min.js"></script>
+  <script>
+	const items = document.querySelectorAll(".data");
+		gsap.from(items, {
+		textContent: 0,
+		duration: 1,
+		ease: Power1.easeIn,
+		snap: { textContent: 1 },
+		stagger: 0.1,
+		});
+  </script>
+  
+</html>

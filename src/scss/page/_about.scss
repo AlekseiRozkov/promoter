@@ -1,0 +1,135 @@
+.about {
+		background-color: $white-color;
+}
+
+.about-main {
+	flex-direction: column;
+}
+.about-hero__title {
+	padding-top: 113px;
+}
+
+.about-hero__title {
+	max-width: 55%;
+
+	margin-bottom: 230px;
+}
+
+.about-stats {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap:64px;
+	margin:0 auto 80px;
+	max-width: 1204px;
+
+	position: relative;
+	z-index: 3;
+}
+
+.about-stat__number {
+	color: $primary-color;
+}
+
+.about-description {
+	max-width: 760px;
+	position: relative;
+	margin: 0 auto;
+	z-index: 2;
+}
+
+.about-description p {
+	margin-bottom: 16px;
+}
+
+.about-description span {
+	color: $secondary-color;
+}
+
+
+.about-img {
+	position: relative;
+	margin-top: -10%;
+	z-index: 1;
+}
+
+.about-img img {
+	max-width: 100%;
+	width: 100%;
+	display: block; 
+	min-height: 300px;
+	object-fit: cover;
+}
+
+.about-img::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: linear-gradient(180deg, #Ffffff 0%, rgba(244, 244, 245, 0.00) 38.86%);
+	z-index: 2; 
+	pointer-events: none; 
+}
+
+.about-stat__number {
+	text-align: center;
+}
+
+.about-stat__text {
+	text-align: center;
+}
+
+
+/* PROJECTION*/
+
+.about-projection	{
+	background-color: $primary-color;
+	color: $white-color;
+	display: flex;
+	justify-content: center;
+	padding-bottom: 190px;
+}
+
+.about-projection-text {
+}
+
+
+
+
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) { 
+	.about-hero__title{
+		padding-top: 40px;
+		margin-bottom: 40px;
+		max-width: 100%;
+
+	}
+
+	.about-stats {
+		grid-template-columns: repeat(2, 2fr);
+		gap:32px;
+		margin:0 auto 40px;
+	}
+
+	
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) { 	
+	.about-projection-text {
+		padding: 20px;
+  }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+	.about-projection {
+		padding-bottom: 150px;
+	}
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 320px) {
+}

@@ -1,0 +1,103 @@
+@use 'sass:math';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400&family=Roboto:wght@400;700&display=swap');
+
+.heading-xl {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 80px;
+  line-height: 110%;
+  font-weight: 400;
+}
+
+.heading-l {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 52px;
+  line-height: 120%;
+  font-weight: 400;
+}
+
+.heading-m {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 34px;
+  line-height: 120%;
+  font-weight: 400;
+}
+
+.heading-s {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 28px;
+	line-height: 125%;
+	font-weight: 400;
+}
+
+.body-xl {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  line-height: 135%;
+  font-weight: 400;
+}
+
+.body-m {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+}
+
+.body-m-bold {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 700;  
+}  
+
+.body-s {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: 400;
+}
+
+.nav {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+} 
+
+@media (max-width: 992px){
+  .heading-xl {
+    font-size: 48px;
+    line-height: 110%;
+  }
+
+  .heading-l {
+    font-size: 36px;
+    line-height: 120%;
+  }
+  
+  .body-xl {
+    font-size: 22px;
+    line-height: 135%;
+  }
+
+  .body-m {
+    font-size: 16px;
+    line-height: 140%;
+  }
+  
+  .nav {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    line-height: 140%;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+}
+
+
+@media (max-width: 480px) {
+ 
+}

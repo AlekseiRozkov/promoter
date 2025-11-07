@@ -1,0 +1,223 @@
+html {
+	 box-sizing: border-box;
+	 height: 100%;
+}
+
+html *,
+html ::after,
+html ::before {
+	 box-sizing: inherit;
+}
+
+body {
+	 display: flex;
+	 flex-direction: column;
+	 justify-content: space-between;
+	 min-width: 320px;
+	 margin: 0;
+	 padding: 0;
+	 color: $black-color;
+	 overflow-wrap: break-word;
+	 background-color: #fff;
+	 height: 100vh;
+	 overflow-x: hidden;
+}
+
+a {
+	 text-decoration: none;
+
+	 &[href] {
+		  cursor: pointer;
+	 }
+}
+
+img {
+	 display: block;
+	 height: auto;
+	 border-style: none;
+}
+
+picture {
+	 display: block;
+}
+
+input,
+select,
+textarea {
+	 display: block;
+	 width: 100%;
+	 padding: 0;
+	 font-family: inherit;
+	 color: $black-color;
+	 background-color: #fff;
+	 border-radius: 0;
+
+	 &:hover,
+	 &:focus {
+		  outline: none;
+	 }
+}
+
+input:not([type=checkbox]):not([type=radio]),
+textarea,
+select {
+	 appearance: none;
+}
+
+select {
+	 cursor: pointer;
+}
+
+textarea {
+	 resize: none;
+}
+
+button {
+	 color: $primary-color;
+}
+
+h1,h2,h3,h4,h5,p,span {
+  margin: 0;
+  padding: 0;
+}
+
+ul,li {
+  padding: 0;
+  margin: 0;
+}
+
+main {
+	display: flex;
+	justify-content: center;
+ }
+
+.container { 
+  max-width: 1680px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 80px;
+  position: relative;
+}
+
+.container-2 { 
+	 max-width: 920px;
+	 margin: 0 auto;
+	 padding: 0 80px;
+  }
+
+ 
+ .pg-icon {
+	background-color: currentColor;
+	width: 100%;
+	display: inline-block;
+	mask-repeat: no-repeat;
+	mask-size: contain; 
+	background-size: contain; 
+	background-position: left;
+ }
+ 
+ .logo-piletilevigroup {
+	mask-image: url('../../img/logo/piletilevi_group.svg');
+ }
+
+ .logo-piletilevi {
+	mask-image: url('../../img/logo/piletilevi.svg');
+ }
+
+ .logo-goout {
+	mask-image: url('../../img/logo/goout.svg');
+ }
+
+ .logo-bilesuserviss {
+	mask-image: url('../../img/logo/bilesuserviss.svg');
+ }
+
+ .logo-bitomat {
+	mask-image: url('../../img/logo/biletomat.svg');
+ }
+
+ .logo-biletoro {
+	mask-image: url('../../img/logo/biletoro.svg');
+ }
+
+ .logo-bilietai {
+	mask-image: url('../../img/logo/bilietai.svg');
+ }
+
+ .logo-kicket {
+	mask-image: url('../../img/logo/kicket.svg');
+ }
+ 
+ .h-20 {
+	height: 20px;
+ }
+
+ .h-30 {
+	height: 30px;
+	grid-template-columns: 2fr;
+ }
+ 
+ .primary {
+	color: $primary-color;
+ }
+
+ .white {
+	color: $white-color;
+ }
+
+.char {
+	transform: translateY(205px);
+	transition: transform .5s;
+}
+
+
+
+
+
+
+
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1200px) {
+	
+	 /**/
+  }
+  
+  /* Medium Devices, Desktops */
+  @media only screen and (max-width: 992px) {
+	.wrapper {
+		display: flex;
+	 	flex-direction: column;
+	}
+
+	 .container {
+		padding: 0 40px;
+	 }
+
+  }
+  
+  /* Small Devices, Tablets */
+  @media only screen and (max-width: 768px) {
+	.container-2 { 
+		padding: 0 40px;
+	 }
+	
+  }
+  
+  /* Extra Small Devices, Phones */
+  @media only screen and (max-width: 480px) {
+	 .wrapper {
+	 	min-height: auto;
+	 }
+	 .container {
+		padding:  0 20px;
+	 }
+	 .container-2 { 
+		padding: 0 20px;
+	 }
+	 
+  }
+  
+  /* Custom, iPhone Retina */
+  @media only screen and (max-width: 320px) {
+  }
